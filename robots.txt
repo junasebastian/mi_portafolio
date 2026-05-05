@@ -1,0 +1,24 @@
+# Robots.txt - Control de buscadores
+
+# Permitir todos los buscadores
+User-agent: *
+Allow: /
+
+# Desallow para rutas específicas
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /.git/
+Disallow: /node_modules/
+
+# Rate limiting
+Crawl-delay: 1
+Request-rate: 10/1s
+
+# Sitemap
+Sitemap: https://tudominio.com/sitemap.xml
+
+# Reglas específicas para Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
